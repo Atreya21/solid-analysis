@@ -2,7 +2,7 @@
 
 **Authors:** Atreya Ghoshal & Dr. Kalpna Sharma  
 **Affiliation:** Department of Mathematics and Statistics, Manipal University Jaipur  
-**Status:** Manuscript Under Peer Review & Patent Filings Pending  
+**Status:** Manuscript in preparation (under review by supervisor) · Patent filing in process through Manipal University Jaipur  
 
 ---
 
@@ -21,14 +21,14 @@
 
 - **Top 10 National Finalist:** Engineering Prototype Showcase, **APOGEE 2025**, BITS Pilani.
 - **First Prize (Winner):** National Project Presentation, **MATHARENA '26**, Jesus and Mary College, University of Delhi (*"Modified Napier's Bone for the 21st Century"*).
-- **Intellectual Property:** Underlying methodologies support two pending Indian Patent filings covering automated 3D material block cutting / spatial packing and parametric solid classification.
+- **Intellectual Property:** Underlying methodologies are the subject of two Indian patent filings, in process through Manipal University Jaipur, covering automated 3D material block cutting / spatial packing and parametric solid classification.
 
 ---
 
 ## Repository Access Policy
 
 > **Source Code & Proofs Protected Pending Publication**  
-> Complete algorithmic implementations, 3D WebGL simulation engines, spatial packing benchmarks, and full analytical proofs are maintained in a private vault repository while the manuscript undergoes peer review and patent examination.  
+> Complete algorithmic implementations, 3D WebGL simulation engines, spatial packing benchmarks, and full analytical proofs are maintained in a private vault repository while the manuscript is prepared for journal submission and the patent filings are completed.  
 > Admissions committees, journal referees, and academic collaborators may request private access via `atreyaghoshal@gmail.com`.
 
 ---
@@ -36,10 +36,10 @@
 ## Citation
 
 ```bibtex
-@article{ghoshal2025solidanalysis,
+@unpublished{ghoshal2025solidanalysis,
   author  = {Atreya Ghoshal and Kalpna Sharma},
   title   = {Solid Analysis: A Unified Theory of Three-Dimensional Mathematical Structures},
-  journal = {Manuscript Under Peer Review},
+  note    = {Manuscript in preparation},
   year    = {2025}
 }
 ```
